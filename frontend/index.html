@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Real-Time Social Media Analytics</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Real-Time Social Media Analytics</h1>
+      <p class="subtitle">Analyze social posts with TextBlob sentiment in real time.</p>
+
+      <section class="card">
+        <h2>Submit Post</h2>
+        <form id="analyze-form">
+          <label>
+            Platform
+            <input id="platform" type="text" value="twitter" required />
+          </label>
+          <label>
+            User (optional)
+            <input id="user" type="text" placeholder="@username" />
+          </label>
+          <label>
+            Text
+            <textarea id="text" rows="4" placeholder="Type a social media post..." required></textarea>
+          </label>
+          <button type="submit">Analyze</button>
+        </form>
+        <pre id="latest-result">No analysis yet.</pre>
+      </section>
+
+      <section class="card">
+        <h2>Live Results</h2>
+        <button id="refresh-btn" type="button">Refresh</button>
+        <div id="summary"></div>
+        <ul id="results-list"></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
